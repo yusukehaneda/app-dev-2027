@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1>利用者の登録</h1>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  <form method="post">
+    <label>名前（ニックネームでよい） <input name="username" value="{{ username or '' }}" maxlength="30" autocomplete="username"></label>
+    <label>パスワード（8文字以上） <input name="password" type="password" autocomplete="new-password"></label>
+    <button>登録</button>
+  </form>
+  <p class="small">授業の練習用です。ほかのサービスと同じパスワードは使わないでください。</p>
+{% endblock %}

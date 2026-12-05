@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ msg.app }}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ url_for('events') }}">{{ msg.app }}</a>
+    <nav>
+      <a href="?lang=ja">日本語</a> | <a href="?lang=en">English</a>
+      {% if g.user %}
+        ｜ {{ g.user.username }}
+        <form class="inline-form" method="post" action="{{ url_for('logout') }}"><button class="link">ログアウト</button></form>
+      {% else %}
+        ｜ <a href="{{ url_for('login') }}">ログイン</a>
+      {% endif %}
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

@@ -29,8 +29,8 @@
 | 10 | チームでの開発 | 10章 | [week10](week10/README.md) | [week09/finish](week09/finish) |
 | 11 | オープンソースソフトウェア | 11章 | [week11](week11/README.md) | [week10/finish](week10/finish) |
 | 12 | Webアプリの構築（基礎） | 3.3、7.4 | [week12](week12/README.md) | [week11/finish](week11/finish) |
-| 13 | Webアプリの構築（発展） | ― | （準備中） | [week12/finish](week12/finish) |
-| 14 | 総括・成果発表 | ― | （準備中） | ― |
+| 13 | Webアプリの構築（発展） | 3.3.5、10.3.4 | [week13](week13/README.md) | [week12/finish](week12/finish) |
+| 14 | 総括・成果発表 | 全体 | [week14](week14/README.md) | ― |
 
 ## 困ったときは
 
@@ -38,10 +38,6 @@
 2. 各回の手順書の最後にある「よくあるエラー」を見る。
 3. 隣の人に聞く。
 4. それでもだめなら、エラー画面のスクリーンショットと「試したこと」を manaba で質問する。
-
-## 教員用
-
-- [deploy/](deploy/README.md)：見本アプリを Ubuntu サーバーに Docker Compose で公開する手順（第13回のデモ用）
 
 ## ライセンス
 

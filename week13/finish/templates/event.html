@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block title %}{{ event.title }}{% endblock %}
+{% block content %}
+  <h1>{{ event.title }}</h1>
+  <p class="date">{{ event.date }}</p>
+  {% if is_owner %}
+    <div class="actions">
+      <a class="button" href="{{ url_for('edit_event', event_id=event.id) }}">編集</a>
+      <form class="inline-form" method="post" action="{{ url_for('delete_event', event_id=event.id) }}"
+            onsubmit="return confirm('このイベントと回答をすべて削除します。よろしいですか？');">
+        <button class="danger">削除</button>
+      </form>
+    </div>
+  {% endif %}
+
+  <h2>{{ msg.answers }}</h2>
+  <p>{% for s in statuses %}{{ msg[s] }} {{ counts[s] }}{% if not loop.last %} ／ {% endif %}{% endfor %}</p>
+  <ul class="list">
+  {% for a in answers %}
+    <li>{{ a.name }}：{{ msg[a.status] }}</li>
+  {% else %}
+    <li>{{ msg.no_answers }}</li>
+  {% endfor %}
+  </ul>
+
+  <h2>{{ msg.answer }}</h2>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  <form method="post" action="{{ url_for('answer', event_id=event.id) }}">
+    <label>名前 <input name="name" maxlength="50"></label>
+    {% for s in statuses %}
+      <label class="inline"><input type="radio" name="status" value="{{ s }}"> {{ msg[s] }}</label>
+    {% endfor %}
+    <button>回答</button>
+  </form>
+  <p><a href="{{ url_for('events') }}">一覧に戻る</a></p>
+{% endblock %}
