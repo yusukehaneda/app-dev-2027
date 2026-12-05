@@ -1,0 +1,21 @@
+# 仮想環境（各自のPCで作る。リポジトリには入れない）
+.venv/
+venv/
+
+# Python が自動で作るファイル
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 実行すると作られるデータ（各自のPCで作る）
+*.db
+events.json
+static/qr.png
+
+# 秘密の情報（絶対に入れない）
+.env
+
+# OS・エディタ
+.DS_Store
+Thumbs.db
+.vscode/

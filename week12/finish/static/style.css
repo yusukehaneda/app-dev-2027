@@ -1,0 +1,15 @@
+body { font-family: "BIZ UDPGothic", "Hiragino Sans", sans-serif; margin: 0; color: #1f2933; background: #f7faf9; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: #0f766e; }
+header a { color: #fff; text-decoration: none; }
+.brand { font-weight: bold; font-size: 1.1em; }
+main { max-width: 720px; margin: 0 auto; padding: 16px 20px 40px; }
+.list { list-style: none; padding: 0; }
+.list li { background: #fff; border: 1px solid #d5e3e0; border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; }
+.date { color: #5b6770; margin-right: 8px; }
+.button { display: inline-block; background: #0f766e; color: #fff; padding: 8px 16px; border-radius: 6px; text-decoration: none; }
+.error { color: #c2410c; font-weight: bold; }
+form label { display: block; margin: 8px 0; }
+form label.inline { display: inline-block; margin-right: 12px; }
+input[name=title], input[name=name] { width: 100%; max-width: 360px; padding: 6px; }
+button { background: #0f766e; color: #fff; border: 0; padding: 8px 16px; border-radius: 6px; cursor: pointer; }
+.small { font-size: 0.85em; }

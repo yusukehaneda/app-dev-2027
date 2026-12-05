@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1>{{ msg.title }}</h1>
+  <ul class="list">
+  {% for e in events %}
+    <li><span class="date">{{ e.date }}</span>
+        <a href="{{ url_for('event_detail', event_id=e.id) }}">{{ e.title }}</a></li>
+  {% else %}
+    <li>{{ msg.empty }}</li>
+  {% endfor %}
+  </ul>
+  <p><a class="button" href="{{ url_for('new_event') }}">{{ msg.new }}</a></p>
+  <p class="small"><a href="{{ url_for('qr') }}">QR</a></p>
+{% endblock %}

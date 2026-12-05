@@ -1,0 +1,7 @@
+# SITE_ADDRESS（.env で設定）
+#   ドメインがあるとき：app.example.jp  → HTTPS の証明書を自動で取る
+#   IPアドレスだけのとき：:80            → HTTP だけで動かす
+{$SITE_ADDRESS} {
+	encode gzip
+	reverse_proxy web:8000
+}

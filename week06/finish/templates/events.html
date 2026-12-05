@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>{{ msg.title }}</title>
+</head>
+<body>
+  <h1>{{ msg.title }}</h1>
+  <p><a href="/events?lang=ja">日本語</a> | <a href="/events?lang=en">English</a></p>
+  <ul>
+  {% for e in events %}
+    <li>{{ e.date }}　{{ e.title }}</li>
+  {% else %}
+    <li>{{ msg.empty }}</li>
+  {% endfor %}
+  </ul>
+</body>
+</html>

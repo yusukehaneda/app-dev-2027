@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>イベント一覧</title>
+</head>
+<body>
+  <h1>イベント一覧</h1>
+  <ul>
+  {% for e in events %}
+    <li>{{ e.date }}　{{ e.title }}</li>
+  {% endfor %}
+  </ul>
+</body>
+</html>

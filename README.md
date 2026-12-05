@@ -1,0 +1,48 @@
+# アプリケーション開発（2027年度 後期）演習リポジトリ
+
+中央大学 国際情報学部「アプリケーション開発」の演習の手順書とサンプルコードです。
+教科書：飯尾淳『アプリケーション開発の基礎』（近代科学社）
+
+授業では、ゼミやサークルの **「イベント出欠アプリ」** を Python と Flask で少しずつ育てていきます。
+
+## 使い方
+
+- 各回のフォルダの `README.md` が、その回の **手順書** です。ブラウザで開いたまま演習を進めてください。
+- 各回の `finish/` フォルダが、その回の **完成コード** です。
+- **遅れたとき・休んだとき**：前の回の `finish/` をコピーすれば、その回の開始時点から始められます。
+- コードのダウンロード：このページ上の緑の「Code」ボタン →「Download ZIP」。
+
+## 各回の手順書
+
+| 回 | テーマ | 教科書 | 手順書 | 開始時点のコード |
+|---|---|---|---|---|
+| 事前 | 開発環境の準備（第2回までに） | 2章 | [setup](setup/README.md) | ― |
+| 1 | アプリの種類 | 1章 | [week01](week01/README.md) | ― |
+| 2 | 開発環境とツール | 2章 | [week02](week02/README.md) | ― |
+| 3 | ユーザインタフェース | 3章 | [week03](week03/README.md) | [week02/finish](week02/finish) |
+| 4 | データの保存 | 4章 | [week04](week04/README.md) | [week03/finish](week03/finish) |
+| 5 | ライブラリの利用 | 6章 | [week05](week05/README.md) | [week04/finish](week04/finish) |
+| 6 | 大規模なプログラム | 5章 | [week06](week06/README.md) | [week05/finish](week05/finish) |
+| 7 | 開発工程 | 7章 | [week07](week07/README.md) | ― |
+| 8 | デバッグと最適化 | 8章 | [week08](week08/README.md) | [week08/bughunt](week08/bughunt) |
+| 9 | エラー処理とテスト | 9章 | [week09](week09/README.md) | [week06/finish](week06/finish) |
+| 10 | チームでの開発 | 10章 | [week10](week10/README.md) | [week09/finish](week09/finish) |
+| 11 | オープンソースソフトウェア | 11章 | [week11](week11/README.md) | [week10/finish](week10/finish) |
+| 12 | Webアプリの構築（基礎） | 3.3、7.4 | [week12](week12/README.md) | [week11/finish](week11/finish) |
+| 13 | Webアプリの構築（発展） | ― | （準備中） | [week12/finish](week12/finish) |
+| 14 | 総括・成果発表 | ― | （準備中） | ― |
+
+## 困ったときは
+
+1. エラーメッセージを **一番下の行から** 読む（英語でも、機械翻訳を使ってでも）。
+2. 各回の手順書の最後にある「よくあるエラー」を見る。
+3. 隣の人に聞く。
+4. それでもだめなら、エラー画面のスクリーンショットと「試したこと」を manaba で質問する。
+
+## 教員用
+
+- [deploy/](deploy/README.md)：見本アプリを Ubuntu サーバーに Docker Compose で公開する手順（第13回のデモ用）
+
+## ライセンス
+
+（教員が決めて追記します）

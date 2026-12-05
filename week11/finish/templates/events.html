@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>{{ msg.title }}</title>
+</head>
+<body>
+  <h1>{{ msg.title }}</h1>
+  <p><a href="/events?lang=ja">日本語</a> | <a href="/events?lang=en">English</a></p>
+  <ul>
+  {% for e in events %}
+    <li>{{ e.date }}　<a href="/events/{{ e.id }}">{{ e.title }}</a></li>
+  {% else %}
+    <li>{{ msg.empty }}</li>
+  {% endfor %}
+  </ul>
+
+  <h2>イベントを追加</h2>
+  {% if error %}<p style="color: red">{{ error }}</p>{% endif %}
+  <form method="post" action="/add">
+    タイトル <input name="title">
+    日付 <input name="date" placeholder="12/24">
+    <button>追加</button>
+  </form>
+</body>
+</html>
