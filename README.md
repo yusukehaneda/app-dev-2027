@@ -31,6 +31,7 @@
 | 12 | Webアプリの構築（基礎） | 3.3、7.4 | [week12](week12/README.md) | [week11/finish](week11/finish) |
 | 13 | Webアプリの構築（発展） | 3.3.5、10.3.4 | [week13](week13/README.md) | [week12/finish](week12/finish) |
 | 14 | 総括・成果発表 | 全体 | [week14](week14/README.md) | ― |
+| 発展 | 自分のアプリを公開する（**任意・加点対象**） | 10.3.4 | [extra/publish](extra/publish/README.md) | 自分のアプリ |
 
 ## 困ったときは
 
